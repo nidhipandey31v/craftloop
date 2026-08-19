@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CraftLoop — Create Account</title>
+
+    <!-- Work Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- LEFT BRAND SECTION -->
+        <section class="welcome-section">
+
+            <div class="welcome-content">
+
+                <div class="eyebrow">
+                    THE CREATIVE COMMUNITY
+                </div>
+
+                <h1>
+                    Welcome to
+                    <span>CraftLoop.</span>
+                </h1>
+
+                <p class="welcome-text">
+                    Share what you create.
+                    Discover what inspires you.
+                    Build something meaningful together.
+                </p>
+
+                <div class="feature-row">
+
+                    <div class="feature">
+                        <span class="feature-dot"></span>
+                        Share your skills
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-dot"></span>
+                        Meet creators
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-dot"></span>
+                        Create together
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIGNUP SECTION -->
+        <section class="form-section">
+
+            <div class="signup-card">
+
+                <a href="#" class="back-link" id="backToLogin">
+                    <span>←</span> Back to login
+                </a>
+
+                <div class="heading-area">
+
+                    <h2>
+                        Create your account
+                    </h2>
+
+                    <p>
+                        Join CraftLoop and start creating.
+                    </p>
+
+                </div>
+
+
+                <form id="signupForm">
+
+                    <!-- FULL NAME -->
+                    <div class="input-group">
+
+                        <label for="fullName">
+                            Full name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="input-group">
+
+                        <label for="email">
+                            Email address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="input-group">
+
+                        <div class="password-label">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <span>
+                                Minimum 8 characters
+                            </span>
+
+                        </div>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a strong password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="signup-button"
+                    >
+                        <span>Create account</span>
+                        <span class="button-arrow">→</span>
+                    </button>
+
+                </form>
+
+
+                <p
+                    class="api-message"
+                    id="apiMessage"
+                >
+                    Your information is secure and will only be used to create your account.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+<link rel="stylesheet" href="../style.css">
+<script src="../script.js"></script>
+</body>
+</html>

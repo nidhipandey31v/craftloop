@@ -1,0 +1,625 @@
+/* =========================================
+   CRAFTLOOP — PREMIUM SIGNUP DESIGN
+========================================= */
+
+:root {
+    --purple: #7c3aed;
+    --purple-dark: #5b21b6;
+    --purple-light: #a78bfa;
+
+    --navy: #17152f;
+    --text: #25213f;
+    --muted: #716d86;
+
+    --border: #e8e4f0;
+    --background: #f7f6fb;
+    --white: #ffffff;
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: "Work Sans", sans-serif;
+
+    background: var(--background);
+
+    color: var(--text);
+
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page {
+    min-height: 100vh;
+
+    display: flex;
+}
+
+
+/* =========================================
+   LEFT SIDE
+========================================= */
+
+.welcome-section {
+    position: relative;
+
+    width: 55%;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(139, 92, 246, 0.12),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 85% 85%,
+            rgba(124, 58, 237, 0.08),
+            transparent 30%
+        ),
+        #f5f3fb;
+}
+
+
+/* Decorative glow */
+
+.welcome-section::before {
+    content: "";
+
+    position: absolute;
+
+    width: 420px;
+    height: 420px;
+
+    border-radius: 50%;
+
+    background: rgba(124, 58, 237, 0.06);
+
+    top: -180px;
+    right: -160px;
+
+    filter: blur(5px);
+}
+
+.welcome-section::after {
+    content: "";
+
+    position: absolute;
+
+    width: 260px;
+    height: 260px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(124, 58, 237, 0.08);
+
+    bottom: -100px;
+    left: -70px;
+}
+
+
+/* Content */
+
+.welcome-content {
+    position: relative;
+    z-index: 2;
+
+    width: 76%;
+
+    max-width: 650px;
+
+    margin: 0 auto;
+}
+
+
+/* Small top label */
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+
+    margin-bottom: 27px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: var(--purple-dark);
+}
+
+.eyebrow::before {
+    content: "";
+
+    width: 28px;
+    height: 2px;
+
+    margin-right: 12px;
+
+    background: var(--purple);
+
+    border-radius: 20px;
+}
+
+
+/* Main heading */
+
+.welcome-content h1 {
+    font-size: clamp(52px, 5vw, 76px);
+
+    line-height: 0.98;
+
+    letter-spacing: -3px;
+
+    font-weight: 800;
+
+    color: var(--navy);
+}
+
+.welcome-content h1 span {
+    display: block;
+
+    margin-top: 8px;
+
+    color: var(--purple);
+}
+
+
+/* Description */
+
+.welcome-text {
+    max-width: 540px;
+
+    margin-top: 30px;
+
+    font-size: 18px;
+
+    line-height: 1.65;
+
+    font-weight: 500;
+
+    color: var(--muted);
+}
+
+
+/* Features */
+
+.feature-row {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 36px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 9px 13px;
+
+    border-radius: 50px;
+
+    background: rgba(255, 255, 255, 0.7);
+
+    border: 1px solid rgba(124, 58, 237, 0.1);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #5d5873;
+}
+
+.feature-dot {
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: var(--purple);
+}
+
+
+/* =========================================
+   RIGHT SIDE
+========================================= */
+
+.form-section {
+    width: 45%;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 50px;
+}
+
+
+/* =========================================
+   SIGNUP CARD
+========================================= */
+
+.signup-card {
+    width: 100%;
+
+    max-width: 460px;
+
+    padding: 42px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border: 1px solid var(--border);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 30px 70px rgba(43, 32, 80, 0.08),
+        0 5px 20px rgba(43, 32, 80, 0.04);
+}
+
+
+/* =========================================
+   BACK LINK
+========================================= */
+
+.back-link {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-bottom: 38px;
+
+    color: #68627c;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+.back-link span {
+    font-size: 18px;
+
+    transition: transform 0.2s ease;
+}
+
+.back-link:hover {
+    color: var(--purple);
+}
+
+.back-link:hover span {
+    transform: translateX(-3px);
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.heading-area h2 {
+    font-size: 32px;
+
+    line-height: 1.15;
+
+    letter-spacing: -1px;
+
+    font-weight: 800;
+
+    color: var(--navy);
+}
+
+.heading-area p {
+    margin-top: 9px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    color: var(--muted);
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+form {
+    margin-top: 32px;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    color: #302b49;
+}
+
+
+/* Password label */
+
+.password-label {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 9px;
+}
+
+.password-label label {
+    margin: 0;
+}
+
+.password-label span {
+    font-size: 11px;
+
+    font-weight: 500;
+
+    color: #9892a8;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.input-group input {
+    width: 100%;
+
+    height: 52px;
+
+    padding: 0 16px;
+
+    border: 1px solid #ded9e9;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    color: var(--navy);
+
+    font-family: "Work Sans", sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.input-group input:hover {
+    border-color: #c9c1da;
+}
+
+.input-group input:focus {
+    border-color: var(--purple);
+
+    background: #fff;
+
+    box-shadow:
+        0 0 0 4px rgba(124, 58, 237, 0.08);
+}
+
+.input-group input::placeholder {
+    color: #aaa5b7;
+
+    font-weight: 400;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.signup-button {
+    position: relative;
+
+    width: 100%;
+
+    height: 54px;
+
+    margin-top: 3px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #8b5cf6,
+        #7138d9
+    );
+
+    color: white;
+
+    font-family: "Work Sans", sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 22px rgba(124, 58, 237, 0.22);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        filter 0.2s ease;
+}
+
+.button-arrow {
+    font-size: 18px;
+
+    transition: transform 0.2s ease;
+}
+
+.signup-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 14px 28px rgba(124, 58, 237, 0.28);
+
+    filter: brightness(1.04);
+}
+
+.signup-button:hover .button-arrow {
+    transform: translateX(4px);
+}
+
+.signup-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.api-message {
+    margin-top: 17px;
+
+    font-size: 12px;
+
+    line-height: 1.55;
+
+    text-align: center;
+
+    color: #918b9f;
+
+    font-weight: 500;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 950px) {
+
+    .page {
+        flex-direction: column;
+    }
+
+    .welcome-section {
+        width: 100%;
+
+        min-height: 55vh;
+
+        padding: 70px 30px;
+    }
+
+    .welcome-content {
+        width: 100%;
+    }
+
+    .form-section {
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 40px 20px 70px;
+    }
+}
+
+
+@media (max-width: 520px) {
+
+    .welcome-section {
+        min-height: 48vh;
+
+        padding: 55px 25px;
+    }
+
+    .welcome-content h1 {
+        font-size: 48px;
+
+        letter-spacing: -2px;
+    }
+
+    .welcome-text {
+        font-size: 16px;
+    }
+
+    .feature-row {
+        gap: 8px;
+    }
+
+    .feature {
+        font-size: 12px;
+    }
+
+    .signup-card {
+        padding: 30px 24px;
+
+        border-radius: 20px;
+    }
+
+    .heading-area h2 {
+        font-size: 27px;
+    }
+}
