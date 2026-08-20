@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CraftLoop | Welcome</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            CraftLoop
+        </div>
+
+        <!-- Top Right Login -->
+        <button class="nav-login" onclick="window.location.href='login.html'">
+            Login
+        </button>
+
+    </nav>
+
+
+    <!-- Main Welcome Section -->
+    <main class="welcome-container">
+
+        <div class="welcome-content">
+
+            <p class="welcome-tag">
+                CREATE • CONNECT • GROW
+            </p>
+
+            <h1>
+                Welcome to <span>CraftLoop</span>
+            </h1>
+
+            <p class="welcome-description">
+                CraftLoop is a creative platform designed to bring creators
+                and viewers together in one place. Create, share, discover,
+                and connect with a community that values creativity.
+            </p>
+
+            <div class="features">
+
+                <div class="feature">
+                    <div class="feature-icon">✦</div>
+                    <div>
+                        <h3>For Creators</h3>
+                        <p>
+                            Showcase your work, build your presence,
+                            and connect with your audience.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">◉</div>
+                    <div>
+                        <h3>For Viewers</h3>
+                        <p>
+                            Discover creative content, explore new ideas,
+                            and support the creators you love.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">↗</div>
+                    <div>
+                        <h3>One Creative Space</h3>
+                        <p>
+                            Everything you need to discover and engage
+                            with creativity in one platform.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Bottom Get Started -->
+            <button class="explore-button" onclick="getStarted()">
+                Get Started
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- Get Started Alert -->
+   <!-- Custom Alert -->
+<div id="customAlert" class="custom-alert">
+
+    <div class="alert-box">
+
+        <div class="alert-icon">!</div>
+
+        <h2>Login Required</h2>
+
+        <p>Please login first to get started.</p>
+
+        <button onclick="closeAlert()">OK</button>
+
+    </div>
+
+</div>
+
+<script>
+    function getStarted() {
+        document.getElementById("customAlert").classList.add("show");
+    }
+
+    function closeAlert() {
+        document.getElementById("customAlert").classList.remove("show");
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CraftLoop | Creator Sign Up</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="creator-signup-container">
+
+        <div class="creator-signup-box">
+
+            <div class="signup-logo">
+                CraftLoop
+            </div>
+
+            <h1>Join as a Creator</h1>
+
+            <p class="creator-subtitle">
+                Tell us a little about yourself and start sharing your creativity.
+            </p>
+
+
+            <form id="creatorSignupForm">
+
+                <!-- Name -->
+                <div class="form-row">
+
+                    <div class="input-group">
+                        <label>First Name</label>
+
+                        <input
+                            type="text"
+                            id="firstName"
+                            placeholder="Enter first name"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label>Last Name</label>
+
+                        <input
+                            type="text"
+                            id="lastName"
+                            placeholder="Enter last name"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- Email -->
+                <div class="input-group">
+
+                    <label>Email</label>
+
+                    <input
+                        type="email"
+                        id="creatorEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Username -->
+                <div class="input-group">
+
+                    <label>Creator Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="@yourusername"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Category -->
+              <div class="input-group">
+
+    <label for="category">Creative Category</label>
+
+    <select id="category" name="category" required>
+
+        <option value="" disabled selected>
+            Select your category
+        </option>
+
+        <option value="art">Art & Illustration</option>
+        <option value="music">Music</option>
+        <option value="photography">Photography</option>
+        <option value="writing">Writing</option>
+        <option value="fashion">Fashion</option>
+        <option value="crafts">Crafts & DIY</option>
+        <option value="other">Other</option>
+
+    </select>
+
+</div>
+
+                <!-- Bio -->
+                <div class="input-group">
+
+                    <label>About You</label>
+
+                    <textarea
+                        id="bio"
+                        placeholder="Tell us about yourself and your creative work..."
+                        rows="4"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="form-row">
+
+                    <div class="input-group">
+
+                        <label>Password</label>
+
+                        <input
+                            type="password"
+                            id="creatorPassword"
+                            placeholder="Create a password"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Confirm Password</label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm password"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Terms -->
+                <label class="creator-terms">
+
+                    <input type="checkbox" required>
+
+                    <span>
+                        I agree to the CraftLoop
+                        <a href="#">Terms & Conditions</a>
+                    </span>
+
+                </label>
+
+
+                <!-- Submit -->
+                <button
+                    type="submit"
+                    class="creator-signup-button"
+                >
+                    Create Creator Account
+                </button>
+
+
+                <p id="creatorMessage"></p>
+
+            </form>
+
+
+            <p class="creator-login-text">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        const creatorForm =
+            document.getElementById("creatorSignupForm");
+
+        creatorForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const password =
+                document.getElementById("creatorPassword").value;
+
+            const confirmPassword =
+                document.getElementById("confirmPassword").value;
+
+            const message =
+                document.getElementById("creatorMessage");
+
+
+            if (password !== confirmPassword) {
+
+                message.textContent =
+                    "Passwords do not match.";
+
+                message.style.color = "#ff6b6b";
+
+                return;
+            }
+
+
+            message.textContent =
+                "Creator account created successfully!";
+
+            message.style.color = "#7cff9b";
+
+        });
+
+    </script>
+
+</body>
+</html>
